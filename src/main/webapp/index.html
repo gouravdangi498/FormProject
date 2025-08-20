@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title> web application</title>
+<style>
+  body {
+    background-color: cyan;
+    font-family: Arial, sans-serif;
+  }
+  table {
+    margin: 20px auto;
+    padding: 10px;
+    border-collapse: collapse;
+  }
+  td {
+    padding: 8px;
+  }
+  input[type="text"], input[type="email"], input[type="password"], input[type="submit"] {
+    padding: 6px;
+    border-radius: 5px;
+    border: 1px solid #555;
+  }
+  input[type="submit"] {
+    background-color: #008CBA;
+    color: white;
+    cursor: pointer;
+  }
+  input[type="submit"]:hover {
+    background-color: #005f73;
+  }
+</style>
+</head>
+<body>
+
+<h1 style="text-align:center;">Welcome to our Registration webapp</h1>
+<h2 style="text-align:center;">Kindly register to proceed further</h2>
+
+<form action="./Register" method="post">
+  <table>
+    <tr>
+      <td><label for="username">User Name</label></td>
+      <td><input type="text" id="username" name="username" placeholder="Enter your name" required></td>
+    </tr>
+    <tr>
+      <td><label for="usercity">User City</label></td>
+      <td><input type="text" id="usercity" name="usercity" placeholder="Enter your city" required></td>
+    </tr>
+    <tr>
+      <td><label for="email">Email ID</label></td>
+      <td><input type="email" id="email" name="email" placeholder="Enter your email" required></td>
+    </tr>
+    <tr>
+      <td><label for="password">Password</label></td>
+      <td><input type="password" id="password" name="password" placeholder="Enter your password" required></td>
+    </tr>
+    <tr>
+      <td colspan="2" style="text-align:center;">
+        <input type="submit" value="Signup">
+      </td>
+    </tr>
+  </table>
+</form>
+
+</body>
+</html>
